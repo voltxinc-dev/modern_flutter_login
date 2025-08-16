@@ -1,0 +1,27 @@
+import 'package:flutter/material.dart';
+
+void main() {
+  runApp(Myapp());
+}
+
+class Myapp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      home: Scaffold(
+        backgroundColor: const Color.fromARGB(255, 216, 203, 244),
+        body: Column(
+          children: [
+            SizedBox(height: 20),
+            Center(
+              child: Text(
+                'Welcome',
+                style: TextStyle(fontSize: 50, fontWeight: FontWeight.w600,fontStyle: ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
